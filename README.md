@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/Email-Li%C3%AAn+h%E1%BB%87-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://facebook.com/username_cua_ban">
-    <img src="https://img.shieldsields.io/badge/Facebook-K%E1%BA%BFt+n%E1%BB%91i-1E293B?style=for-the-badge&logo=facebook&logoColor=38BDF8" alt="Facebook" />
+    <img src="https://img.shields.io/badge/Facebook-K%E1%BA%BFt+n%E1%BB%91i-1E293B?style=for-the-badge&logo=facebook&logoColor=38BDF8" alt="Facebook" />
   </a>
 </p>
 
