@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  Xin chào! Mình là <strong>Khánh Ngọc</strong> — lập trình viên yêu thích xây dựng phần mềm gọn gàng, hệ thống thực tế và ứng dụng AI/RAG vào đời sống.
+  Xin chào! Mình là <strong>Khánh Ngọc</strong> lập trình viên yêu thích xây dựng phần mềm gọn gàng, hệ thống thực tế và ứng dụng AI/RAG vào đời sống.
 </p>
 
 <br />
